@@ -1,0 +1,16 @@
+{
+  "name": "Tecno Burguer",
+  "short_name": "Tecno Burguer",
+  "description": "Hambúrguer de chapa no Jardim Brasília, Zona Leste de São Paulo. Peça pelo iFood ou 99Food.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0E1B30",
+  "theme_color": "#0E1B30",
+  "icons": [
+    {
+      "src": "assets/marca/logo-tb.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}
